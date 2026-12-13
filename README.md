@@ -16,3 +16,5 @@ TryHackMe SOC Level 1, Linux, Python and networking
 ## Goal
 
 Finish all 24 days and keep building blue team skills
+
+[TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)
